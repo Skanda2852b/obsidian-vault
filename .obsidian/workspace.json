@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Test.md",
+                "file": "cy resume details.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Test"
+              "title": "cy resume details"
             }
           }
         ]
@@ -196,9 +196,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "c3e97be966eaed16",
+  "active": "160f5cf7f5833ed2",
   "lastOpenFiles": [
-    "Test.md",
+    "cy resume details.md",
     "siri.md"
   ]
 }
