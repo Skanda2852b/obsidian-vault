@@ -20,4 +20,5 @@ Technologies used
 Architecture
 Both use the worker pool pattern: generator → buffered channel → fixed goroutine workers → collector, with sync.WaitGroup for synchronization. The task processor shows linear speedup up to CPU cores; the scanner plateaus due to network I/O limits.
 
-name of the project
+name of the project:Go Concurrency Showcase: Worker Pools for CPU & I/O-Bound Parallelism
+
