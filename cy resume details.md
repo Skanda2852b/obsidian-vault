@@ -27,4 +27,4 @@ name of the project:Go Concurrency Showcase: Worker Pools for CPU & I/O-Bound Pa
 offered by Networking Academy
 through the Cisco Networking Academy program.
 
-- delloite cybersecurity 
+- delloite cybersecurity simulation
