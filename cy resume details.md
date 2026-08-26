@@ -22,4 +22,3 @@ Both use the worker pool pattern: generator → buffered channel → fixed gorou
 
 name of the project:Go Concurrency Showcase: Worker Pools for CPU & I/O-Bound Parallelism
 
-x wdc
