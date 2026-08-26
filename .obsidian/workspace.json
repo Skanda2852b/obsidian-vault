@@ -159,6 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "cy resume details.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
