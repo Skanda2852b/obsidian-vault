@@ -1,7 +1,7 @@
 
 ### First program - LEDs blinking
 
-```
+```cpp
 int leds[] = {11, A2, A3, A4, A5}; // Assign pins for the LEDs
 int numLEDs = 5;
 int delayTime = 1000; // Delay between LED changes in milliseconds
@@ -38,8 +38,7 @@ void loop() {
 
 ### Second program - Buzzer
 
-
-```
+```cpp
 // Define pin
 // RM17 - RM9 connected
 
@@ -63,5 +62,47 @@ void loop() {
 
   // digitalWrite(buzzer_pin, LOW);
   return;
+}
+```
+
+### 3rd program - ultrasonic sensor
+
+```cpp
+const int trigPin = 6;   // Trig Arduino pin 21/D7 or Board pin 37
+const int echoPin = 7;   // Echo Arduino pin 20/D6 or Board pin 35
+
+// Defines variables
+long duration;
+int distance;
+
+void setup() {
+  pinMode(trigPin, OUTPUT); // Sets the trigPin as an Output
+  pinMode(echoPin, INPUT);  // Sets the echoPin as an Input
+
+  Serial.begin(9600); // Starts the serial communication
+}
+
+void loop() {
+  // Clears the trigPin
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+
+  // Sets the trigPin on HIGH state for 10 microseconds
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  // Reads the echoPin and returns the sound wave travel time
+  // in microseconds
+  duration = pulseIn(echoPin, HIGH);
+
+  // Calculating the distance
+  distance = duration * 0.034 / 2;
+
+  // Prints the distance on the Serial Monitor
+  Serial.print("Distance: ");
+  Serial.println(distance);
+
+  delay(2000);
 }
 ```
