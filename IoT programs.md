@@ -106,3 +106,28 @@ void loop() {
   delay(2000);
 }
 ```
+
+### 4th program
+
+```cpp
+// Define pin
+// Make the connection
+// RM17 - RM9 connected
+
+int Relay_pin = 8; // Arduino pin #23/D9 or Board pin P38
+
+void setup() {
+  pinMode(Relay_pin, OUTPUT);  // Declare relay pin as OUTPUT
+  Serial.begin(9600);          // Start the Serial communication
+
+  digitalWrite(Relay_pin, HIGH); // Make the output HIGH
+}
+
+void loop() {
+  digitalWrite(Relay_pin, LOW);  // Make the pin LOW
+  delay(1000);                    // Delay of 1 second
+
+  digitalWrite(Relay_pin, HIGH); // Make the pin HIGH
+  delay(1000);                    // Delay of 1 second and continue in the loop
+}
+```
