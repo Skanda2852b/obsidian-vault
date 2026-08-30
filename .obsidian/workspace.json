@@ -79,7 +79,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -132,7 +133,7 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
+                "useHierarchy": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -160,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "cy resume details.md",
+                "file": "IoT programs.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
