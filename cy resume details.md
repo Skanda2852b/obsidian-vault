@@ -40,7 +40,7 @@ Framework: Next.js 14+ (App Router) for both the frontend UI and backend API rou
 Styling & UI: Tailwind CSS for styling, Framer Motion for complex, smooth 3D animations and transitions, and Radix UI (via Shadcn UI) for accessible components.
 State Management: Zustand is used for global state management (handling navigation, chat history, and scan results).
 Database & ORM: PostgreSQL (hosted on Supabase) interacting via the Prisma ORM.
-Authentication: NextAuth.js using a custom Credentials provider alongside bcryptjs for secure password hashing.
+Authentication: NextAuth.js using a custom Credentials provider alongside bcryptjs for secure password 
 Icons & Assets: Lucide React for consistent iconography.
 🔍 What the Project Does
 When a user enters a URL, the application performs a multi-phase security analysis:
