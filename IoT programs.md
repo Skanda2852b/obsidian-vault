@@ -1,5 +1,5 @@
 
-int leds[] = {11, A2, A3, A4, A5}; // Assign pins for the LEDs
+\\\ int leds[] = {11, A2, A3, A4, A5}; // Assign pins for the LEDs
 int numLEDs = 5;
 int delayTime = 1000; // Delay between LED changes in milliseconds
 int direction = 1; // 1 for forward, -1 for backward
@@ -30,4 +30,4 @@ void loop() {
 
   // if (direction = 1)
   //   digitalWrite(numLEDs, LOW);
-}
+} \\\
