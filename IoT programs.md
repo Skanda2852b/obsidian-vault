@@ -35,3 +35,33 @@ void loop() {
   //   digitalWrite(numLEDs, LOW);
 }
 ```
+
+### Second program - Buzzer
+
+
+```
+// Define pin
+// RM17 - RM9 connected
+
+int buzzer_pin = 9; // Arduino pin #23/D9 or Board pin P38
+
+void setup() {
+  pinMode(buzzer_pin, OUTPUT);
+  Serial.begin(9600);
+
+  digitalWrite(buzzer_pin, HIGH);
+}
+
+void loop() {
+  digitalWrite(buzzer_pin, LOW);
+  Serial.print("relay OFF");
+  delay(1000);
+
+  digitalWrite(buzzer_pin, HIGH);
+  Serial.print("relay ON");
+  delay(1000);
+
+  // digitalWrite(buzzer_pin, LOW);
+  return;
+}
+```
