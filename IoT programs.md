@@ -1,4 +1,5 @@
 
+### First program - LEDs blinking
 
 ```
 int leds[] = {11, A2, A3, A4, A5}; // Assign pins for the LEDs
