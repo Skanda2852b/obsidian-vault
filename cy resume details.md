@@ -62,3 +62,12 @@ HistoryView: A user-specific dashboard that fetches data from the PostgreSQL dat
 ChatBot Component: A globally accessible floating sidebar that acts as a ChatGPT-style interface with chat history, session limits, and contextual security advic
 
 
+CN-
+cy lab
+portswigger
+burpsuite
+wazuh
+tailscale
+zaproxy
+websites: cyberchef,caeser cypher,cyphertype
+angry ip scanner-to see open ports
