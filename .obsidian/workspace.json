@@ -171,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "IoT programs.md",
+                "file": "cy resume details.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -209,7 +209,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "03e9bb93e609ca16",
+  "active": "bf449d5d5bcc5ec8",
   "lastOpenFiles": [
     "IoT programs.md",
     "cy resume details.md",
