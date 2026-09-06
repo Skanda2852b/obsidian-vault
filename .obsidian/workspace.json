@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cy resume details.md",
+                "file": "IoT programs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cy resume details"
+              "title": "IoT programs"
             }
           }
         ],
@@ -171,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "cy resume details.md",
+                "file": "IoT programs.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -209,7 +209,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "bf449d5d5bcc5ec8",
+  "active": "c3e97be966eaed16",
   "lastOpenFiles": [
     "IoT programs.md",
     "cy resume details.md",

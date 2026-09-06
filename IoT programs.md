@@ -131,3 +131,62 @@ void loop() {
   delay(1000);                    // Delay of 1 second and continue in the loop
 }
 ```
+
+### 5th program
+
+```cpp
+// Connect RM3 to RM20
+
+int res = 0; // Declaring the variable that will store the value of photoresistor
+int sensor = A0; // Assigning Arduino pin for photoresistor
+int led = A2; // Assigning Arduino pin for LED
+
+void setup() {
+  Serial.begin(9600); // Setting the baud rate for serial communication
+  pinMode(A2, OUTPUT); // Assigning mode to LED pin
+}
+
+void loop() {
+  res = analogRead(sensor); // Getting the value of photoresistor
+  Serial.println(res); // Displaying the photoresistor value on serial monitor
+
+  if(res > 100) {
+    // When the value of sensor is less than 100
+    Serial.println("Low intensity"); // Displaying low intensity
+    digitalWrite(A2, LOW); // Keep the LED off
+  }
+  else {
+    // Otherwise turn the light on
+    Serial.println("High Intensity"); // Displaying high intensity
+    digitalWrite(A2, HIGH); // Turn the LED on
+  }
+
+  delay(1000); // Delay of 1 second
+}
+```
+
+### 6th program
+
+```cpp
+// Define pin
+// RM6 - RM23 connected
+
+int soil_pin = 1; // Arduino pin #9/A1 or Board pin P11
+
+void setup() {
+  pinMode(soil_pin, INPUT); // Declare soil sensor pin as INPUT
+  Serial.begin(9600); // Start the Serial communication
+}
+
+void loop() {
+  int moisture_value = analogRead(soil_pin); // Read the soil moisture value
+
+  Serial.print("Soil Moisture value : "); // Display the soil moisture value
+  Serial.println(moisture_value); // Display the moisture value
+
+  // Checks if it has reached the threshold value
+
+  delay(1000); // Delay of 1 second
+}
+```
+
