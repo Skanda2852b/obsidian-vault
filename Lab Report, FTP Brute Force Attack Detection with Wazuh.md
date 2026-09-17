@@ -456,3 +456,5 @@ The same conceptual detection pipeline applies. Version drift in rule IDs is the
 **Report compiled:** 16 September 2026
 **Total troubleshooting steps addressed:** 14
 **Critical lessons:** 3 (network mode, logcollector startup ordering, rule ID version drift)
+
+![[wazuh-module-agents-001-general-1789546283.pdf]]
