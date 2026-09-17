@@ -328,21 +328,4 @@ A **production-grade SIEM/SOC home lab**:
 
 ---
 
-## 🚀 Suggested Next Steps (Optional)
-
-1. **Active Response for custom rules** — kill the offending process on 100201/100301/100501
-2. **Slack/Telegram/Email notifications** for level ≥ 12 alerts
-3. **Shuffle + TheHive** — auto-create SOC cases from high-severity alerts
-4. **Dashboard widgets** — custom threat hunting views
-5. **FIM (syscheck)** for real-time file monitoring of `/etc/cron.d`, `~/.ssh/authorized_keys`
-6. **Additional detections** — SSH key tampering, cron persistence, kernel modules, container escapes
-7. **Backup the working configs**:
-   ```bash
-   [KALI] sudo cp /var/ossec/etc/rules/local_rules.xml /var/ossec/etc/rules/local_rules.xml.working
-   [DEBIAN] cp /var/ossec/etc/ossec.conf /var/ossec/etc/ossec.conf.working
-   [DEBIAN] cp /etc/audit/rules.d/99-wazuh-lab.rules /etc/audit/rules.d/99-wazuh-lab.rules.working
-   ```
-
----
-
 **Session outcome:** ✅ The entire workflow from your original diagram is now live, tested, and verified with real events. You have a functional SOC lab you can extend, break, and rebuild as you learn. 🎉
