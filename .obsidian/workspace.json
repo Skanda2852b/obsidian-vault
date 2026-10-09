@@ -65,12 +65,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI Goat Lite — Complete Project Overview.md",
+                "file": "AI Goat LLM Top 10 attack plan— Complete Project Overview.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI Goat Lite — Complete Project Overview"
+              "title": "AI Goat LLM Top 10 attack plan— Complete Project Overview"
             }
           }
         ],
@@ -254,7 +254,7 @@
   "active": "4230985dbbd60c49",
   "lastOpenFiles": [
     "Wazuh SOC Lab — Detailed Session Report.md",
-    "AI Goat Lite — Complete Project Overview.md",
+    "AI Goat LLM Top 10 attack plan— Complete Project Overview.md",
     "Lab Report, FTP Brute Force Attack Detection with Wazuh.md",
     "wazuh-module-agents-001-general-1789546283.pdf",
     "IoT programs.md",
